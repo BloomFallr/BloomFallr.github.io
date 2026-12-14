@@ -337,7 +337,7 @@ h2 {
 .news-item,
 .writing-item {
     display: grid;
-    grid-template-columns: 108px minmax(0, 1fr);
+    grid-template-columns: var(--date-width, 108px) minmax(0, 1fr);
     gap: 16px;
     align-items: baseline;
 }
@@ -434,7 +434,18 @@ h2 {
     padding: 0;
 }
 
-.writing-item time {
+#experience {
+    scroll-margin-top: 80px;
+}
+
+.about-page ~ section .writing-list {
+    --date-width: 150px;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.writing-item time,
+.writing-item > span {
     color: var(--muted);
     font-family: "Segoe UI", Arial, sans-serif;
     font-size: 0.95rem;
